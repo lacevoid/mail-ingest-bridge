@@ -1,0 +1,13 @@
+{
+  "name": "mail-ingest-bridge",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-12-29",
+  "workers_dev": false,
+  "addresses": ["*@rooty.id"],
+  "vars": {
+    "INGEST_URL": "https://mailingests1.rooty.id/ingest",
+    "ALLOWED_DOMAIN": "rooty.id",
+    "FALLBACK_ADDRESS": "fallback@example.com",
+    "MAX_BYTES": "20971520"
+  }
+}
